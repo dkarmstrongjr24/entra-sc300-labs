@@ -6,7 +6,7 @@ Hands-on Microsoft Entra ID labs, built while studying for **SC-300: Microsoft I
 
 | # | Lab | What it covers | Status |
 |---|---|---|---|
-| 01 | [Users and groups](labs/01-users-and-groups/) | Create and manage users and groups from the Azure CLI | Not started |
+| 01 | [Users and groups](labs/01-users-and-groups/) | Create and manage users and groups from the Azure CLI | Done |
 | 02 | [SAML single sign-on](labs/02-saml-sso/) | Connect a SaaS app to Entra ID with SAML SSO | Not started |
 | 03 | [OIDC app registration](labs/03-oidc-app/) | Register an app and sign in with OpenID Connect | Not started |
 | 04 | [Sign-in and audit logs](labs/04-sign-in-and-audit-logs/) | Read and query sign-in and audit logs | Not started |
