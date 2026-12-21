@@ -3,7 +3,7 @@
 **Goal:** Register an app and sign in with OpenID Connect
 
 **SC-300 area:** _fill in_
-**Status:** Not started
+**Status:** In progress
 
 ## Why it matters
 _One or two sentences on the real-world problem this solves._
